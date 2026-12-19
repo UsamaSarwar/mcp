@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: ENUM One docs
-    url: https://one.enumdigital.com/docs/mcp
-    about: How to connect ENUM One's MCP server and what each tool does.
   - name: Contact the maintainer
     url: https://www.usama.dev
     about: Usama Sarwar, contact@usama.dev, WhatsApp wa.me/923100007773.

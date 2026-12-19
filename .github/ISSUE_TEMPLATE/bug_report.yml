@@ -10,7 +10,6 @@ body:
     attributes:
       label: Plugin
       options:
-        - enum-one
         - Other (say which below)
     validations:
       required: true

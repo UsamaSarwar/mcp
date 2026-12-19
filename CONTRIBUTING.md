@@ -14,7 +14,7 @@ Thanks for helping. This repo holds MCP servers, plugins and agent skills that w
 
 <h2 id="report-a-bug-or-ask-for-something"><img src=".github/assets/icons/map.svg" width="22" height="22" align="absmiddle" alt=""> Report a bug or ask for something</h2>
 
-Open an issue with the **Bug report** or **Feature request** form and pick the plugin it's about. For a problem in the tool itself rather than its plugin (for example the ENUM One app), use that tool's own support or docs.
+Open an issue with the **Bug report** or **Feature request** form and pick the plugin it's about. For a problem in the tool itself rather than its plugin, use that tool's own support or docs.
 
 <a href="https://github.com/UsamaSarwar/mcp/issues/new/choose"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/buttons/new-issue-dark.svg"><img src=".github/assets/buttons/new-issue-light.svg" height="40" alt="Open an issue"></picture></a>
 
@@ -37,9 +37,6 @@ Open an issue with the **Bug report** or **Feature request** form and pick the p
    ```
 5. Bump `version` in the plugin's `plugin.json` and its marketplace entry when its behaviour changes.
 6. Open the pull request and fill in the template.
-
-> [!NOTE]
-> `enum-one/` is generated from the ENUM One source and replaced on each release. Pull requests to it are welcome: they're copied into the source, so the next release keeps your change.
 
 <h2 id="writing-skills"><img src=".github/assets/icons/sparkles.svg" width="22" height="22" align="absmiddle" alt=""> Writing skills</h2>
 

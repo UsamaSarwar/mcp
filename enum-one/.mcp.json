@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "enum-one": {
-      "type": "http",
-      "url": "https://one.enumdigital.com/api/mcp"
-    }
-  }
-}

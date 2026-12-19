@@ -185,9 +185,9 @@ pre{background:var(--code);border:1px solid var(--line);border-radius:14px;paddi
 
 <section aria-labelledby="plugins">
   <h2 id="plugins">Plugins</h2>
-  <p class="sub">${plugins.length} plugin${plugins.length === 1 ? "" : "s"}, each with its server, skills and docs.</p>
+  <p class="sub">${plugins.length ? `${plugins.length} plugin${plugins.length === 1 ? "" : "s"}, each with its server, skills and docs.` : "Each plugin comes with its server, skills and docs."}</p>
   <div class="grid">${cards}
-    <div class="soon"><div>${icon("package")}<p>More plugins are on the way.</p></div></div>
+    <div class="soon"><div>${icon("package")}<p>${plugins.length ? "More plugins are on the way." : "The first plugins are on the way."}</p></div></div>
   </div>
 </section>
 </main>

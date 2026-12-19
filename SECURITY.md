@@ -21,7 +21,7 @@ Include:
 - what you found and how to reproduce it,
 - what it could let someone do.
 
-Problems in a tool's own service, such as the ENUM One app or its MCP server at `one.enumdigital.com`, can go to the same place and will be passed on to that tool's team.
+Problems in a tool's own service, such as its app or its MCP server, can go to the same place and will be passed on to that tool's team.
 
 <h2 id="what-happens-next"><img src=".github/assets/icons/circle-check.svg" width="22" height="22" align="absmiddle" alt=""> What happens next</h2>
 

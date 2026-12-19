@@ -43,22 +43,7 @@ npx skills add https://github.com/UsamaSarwar/mcp/tree/main/<plugin>
 
 <h2 id="plugins"><img src=".github/assets/icons/blocks.svg" width="22" height="22" align="absmiddle" alt=""> Plugins</h2>
 
-<a href="enum-one/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/plugins/enum-one-dark.svg"><img src=".github/assets/plugins/enum-one-light.svg" width="100%" alt="ENUM One: the Customer & Revenue Operating System by Enum Digital, inside any AI app or agent"></picture></a>
-
-```text
-https://one.enumdigital.com/api/mcp
-```
-
-```text
-/plugin install enum-one@usamasarwar-mcp
-```
-
-<p>
-  <a href="enum-one/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/buttons/folder-dark.svg"><img src=".github/assets/buttons/folder-light.svg" height="34" alt="Folder"></picture></a>
-  <a href="https://one.enumdigital.com/docs/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/buttons/docs-dark.svg"><img src=".github/assets/buttons/docs-light.svg" height="34" alt="Docs"></picture></a>
-</p>
-
-<sub>More plugins are on the way. Each one gets its own folder, its logo and a card here.</sub>
+<sub>The first plugins are on the way. Each one gets its own folder, its logo and a card here.</sub>
 
 <h2 id="whats-in-a-plugin"><img src=".github/assets/icons/package.svg" width="22" height="22" align="absmiddle" alt=""> What's in a plugin</h2>
 
@@ -92,7 +77,7 @@ https://one.enumdigital.com/api/mcp
 
 <h2 id="license"><img src=".github/assets/icons/scale.svg" width="22" height="22" align="absmiddle" alt=""> License</h2>
 
-[MIT](LICENSE), unless a plugin's folder has its own LICENSE. Each tool's name and logo belong to its owner: ENUM One and its logo belong to Enum Digital. Icons are from [Lucide](https://lucide.dev) ([ISC](.github/assets/LUCIDE-LICENSE)).
+[MIT](LICENSE), unless a plugin's folder has its own LICENSE. Each tool's name and logo belong to its owner. Icons are from [Lucide](https://lucide.dev) ([ISC](.github/assets/LUCIDE-LICENSE)).
 
 <br>
 
