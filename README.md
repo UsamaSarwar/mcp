@@ -43,7 +43,15 @@ npx skills add https://github.com/UsamaSarwar/mcp/tree/main/<plugin>
 
 <h2 id="plugins"><img src=".github/assets/icons/blocks.svg" width="22" height="22" align="absmiddle" alt=""> Plugins</h2>
 
-<sub>The first plugins are on the way. Each one gets its own folder, its logo and a card here.</sub>
+<a href="thejobsapi/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/plugins/thejobsapi-dark.svg"><img src=".github/assets/plugins/thejobsapi-light.svg" width="100%" alt="The Jobs API: find jobs by city and check employer requirements"></picture></a>
+
+```text
+https://thejobsapi.com/mcp/oauth
+```
+
+```text
+/plugin install thejobsapi@usamasarwar-mcp
+```
 
 <h2 id="whats-in-a-plugin"><img src=".github/assets/icons/package.svg" width="22" height="22" align="absmiddle" alt=""> What's in a plugin</h2>
 

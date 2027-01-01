@@ -1,0 +1,9 @@
+{
+  "name": "thejobsapi",
+  "version": "0.1.0",
+  "description": "Find jobs by city and check which qualifications employers require or prefer.",
+  "homepage": "https://thejobsapi.com/docs/mcp",
+  "author": {
+    "name": "The Jobs API"
+  }
+}

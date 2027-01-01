@@ -7,5 +7,12 @@
   "metadata": {
     "description": "MCP Marketplace by Usama Sarwar: MCP servers, plugins and agent skills for any AI app: Claude, ChatGPT, Cursor and more. Each tool has one folder with its whole bundle."
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "thejobsapi",
+      "version": "0.1.0",
+      "description": "Find jobs by city and check which qualifications employers require or prefer.",
+      "source": "./thejobsapi"
+    }
+  ]
 }

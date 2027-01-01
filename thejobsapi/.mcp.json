@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "thejobsapi": {
+      "type": "http",
+      "url": "https://thejobsapi.com/mcp/oauth"
+    }
+  }
+}
