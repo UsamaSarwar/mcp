@@ -8,6 +8,7 @@ body:
       label: Plugin
       options:
         - A new plugin
+        - thejobsapi
         - Other (say which below)
     validations:
       required: true
